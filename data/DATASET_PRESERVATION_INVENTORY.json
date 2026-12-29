@@ -1,0 +1,103 @@
+{
+  "inventory_date": "2026-11-16T09:54:06.819701+00:00",
+  "inventory_type": "Existing Dataset Preservation Check",
+  "module": "2.2.4 - Weather API Integration",
+  "datasets": [
+    {
+      "name": "Andhra Pradesh OSM PBF (Source)",
+      "path": "C:\\Users\\namba\\OneDrive\\Desktop\\Parallax major\\data\\raw\\osm\\andhra_pradesh-latest.osm.pbf",
+      "type": "OSM PBF",
+      "size_bytes": 90964366,
+      "size_mb": 86.75,
+      "sha256": "560a6c73ae9c30f48a21be80a959d8fb839a8faf82b5c24199b521ee0a123825",
+      "last_modified": "2026-10-17T18:09:05.789274",
+      "provenance": "OpenStreetMap via download.openstreetmap.fr",
+      "description": "Original Andhra Pradesh OSM extract - source file for clipping",
+      "status": "present"
+    },
+    {
+      "name": "Ajit Singh Nagar Points GeoJSON",
+      "path": "C:\\Users\\namba\\OneDrive\\Desktop\\Parallax major\\data\\processed\\osm\\ajit_singh_nagar_points.geojson",
+      "type": "GeoJSON",
+      "size_bytes": 47189,
+      "size_mb": 0.05,
+      "sha256": "1d8d8f517ef344dca0bcbf229d8296da1494102bf0eb61fbf5c5edd37c0f5b6f",
+      "last_modified": "2026-10-17T18:12:53.186248",
+      "provenance": "Processed from OSM PBF (Module 2.2.3C)",
+      "description": "Ajit Singh Nagar points of interest (116 features)",
+      "status": "present"
+    },
+    {
+      "name": "Ajit Singh Nagar Roads GeoJSON",
+      "path": "C:\\Users\\namba\\OneDrive\\Desktop\\Parallax major\\data\\processed\\osm\\ajit_singh_nagar_lines.geojson",
+      "type": "GeoJSON",
+      "size_bytes": 420229,
+      "size_mb": 0.4,
+      "sha256": "61e6b6d0e6f02b0f7ebc183d53115c763d8d69dc7c428c8794ae77054764394a",
+      "last_modified": "2026-10-17T18:13:05.110647",
+      "provenance": "Processed from OSM PBF (Module 2.2.3C)",
+      "description": "Ajit Singh Nagar road network (900 features)",
+      "status": "present"
+    },
+    {
+      "name": "Ajit Singh Nagar Buildings GeoJSON",
+      "path": "C:\\Users\\namba\\OneDrive\\Desktop\\Parallax major\\data\\processed\\osm\\ajit_singh_nagar_multipolygons.geojson",
+      "type": "GeoJSON",
+      "size_bytes": 7762914,
+      "size_mb": 7.4,
+      "sha256": "9105196d5495313b191e7845e419fbb40fda9bb796007be8a34e656459ec1653",
+      "last_modified": "2026-10-17T18:13:36.487507",
+      "provenance": "Processed from OSM PBF (Module 2.2.3C)",
+      "description": "Ajit Singh Nagar building footprints (9,731 features)",
+      "status": "present"
+    },
+    {
+      "name": "OSM Metadata",
+      "path": "C:\\Users\\namba\\OneDrive\\Desktop\\Parallax major\\data\\raw\\osm\\metadata.json",
+      "type": "JSON",
+      "size_bytes": 3259,
+      "size_mb": 0.0,
+      "sha256": "7b50b755f1b36e67bfa17a00902fcf41f6b40327bf4940614580528fbaf3025c",
+      "last_modified": "2026-10-17T18:14:04.476084",
+      "provenance": "Created during Module 2.2.3C",
+      "description": "OSM source provenance and processing metadata",
+      "status": "present"
+    },
+    {
+      "name": "Historical Precipitation CSV",
+      "path": "C:\\Users\\namba\\OneDrive\\Desktop\\Parallax major\\data\\processed\\weather\\ajit_singh_nagar_precipitation_daily.csv",
+      "type": "CSV",
+      "size_bytes": 26801,
+      "size_mb": 0.03,
+      "sha256": "8211d75115ca567b750cb917c23b90ef78802b090a4cb67c2610779bd9362146",
+      "last_modified": "2026-11-16T15:18:14.036707",
+      "provenance": "Open-Meteo Historical Weather API (Module 2.2.4)",
+      "description": "Daily precipitation 2022-2024 (1,096 days)",
+      "status": "present"
+    },
+    {
+      "name": "Weather Raw API Response",
+      "path": "C:\\Users\\namba\\OneDrive\\Desktop\\Parallax major\\data\\raw\\weather\\raw_openmeto_api_response.json",
+      "type": "JSON",
+      "size_bytes": 63410,
+      "size_mb": 0.06,
+      "sha256": "fd19e0b445b87b1d97c2db1cb42e42d7b051b8a2d701961958fb6f3a600dbf94",
+      "last_modified": "2026-11-16T15:18:13.956549",
+      "provenance": "Open-Meteo Historical Weather API (Module 2.2.4)",
+      "description": "Raw API response for historical precipitation",
+      "status": "present"
+    },
+    {
+      "name": "Weather Metadata",
+      "path": "C:\\Users\\namba\\OneDrive\\Desktop\\Parallax major\\data\\raw\\weather\\metadata.json",
+      "type": "JSON",
+      "size_bytes": 3827,
+      "size_mb": 0.0,
+      "sha256": "f488b257661abe9374e1b25d5bcdb64a5252460a39ab4a4ae9acf8288db0e513",
+      "last_modified": "2026-11-16T15:18:23.172958",
+      "provenance": "Created during Module 2.2.4",
+      "description": "Weather dataset metadata",
+      "status": "present"
+    }
+  ]
+}

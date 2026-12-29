@@ -1,0 +1,119 @@
+[
+  {
+    "id": "dasara-2026",
+    "event_type": "festival",
+    "name": "Dasara Sarannavaratri 2026",
+    "description": "Nine-night Navaratri festival at Sri Kanaka Durga Temple on Indrakeeladri Hill",
+    "location": {
+      "name": "Sri Durga Malleswara Swamy Varla Devasthanam, Indrakeeladri",
+      "latitude": 16.525,
+      "longitude": 80.64
+    },
+    "start_time": "2026-10-11T00:00:00",
+    "end_time": "2026-10-20T23:59:59",
+    "expected_attendance": "Large (devotees from Andhra Pradesh, Telangana, Tamil Nadu, Karnataka)",
+    "affected_roads": [
+      "Pamula Kaluva Junction",
+      "PCR Junction",
+      "Prakasam Statue",
+      "Gadda Bomma Centre"
+    ],
+    "source": "The Hindu, The Hans India",
+    "verification_status": "verified",
+    "provenance": "documented_news_report",
+    "event_status": "completed",
+    "timestamp": "2026-11-18T00:00:00"
+  },
+  {
+    "id": "vijayawada-utsav-2026",
+    "event_type": "public_event",
+    "name": "Vijayawada Utsav 2.0",
+    "description": "10-day cultural festival at MBP Stadium, Punnami Ghat, and other locations across the city",
+    "location": {
+      "name": "Makineni Basava Punnaiah (MBP) Stadium, Ajith Singh Nagar",
+      "latitude": 16.539,
+      "longitude": 80.645
+    },
+    "start_time": "2026-10-11T00:00:00",
+    "end_time": "2026-10-20T23:59:59",
+    "expected_attendance": "Large (city residents and devotees visiting Kanaka Durga temple)",
+    "affected_roads": [
+      "Roads near MBP Stadium",
+      "Punnami Ghat access roads"
+    ],
+    "source": "The Hans India",
+    "verification_status": "verified",
+    "provenance": "documented_news_report",
+    "event_status": "completed",
+    "timestamp": "2026-11-18T00:00:00"
+  },
+  {
+    "id": "bhavani-mandala-2026",
+    "event_type": "religious",
+    "name": "Bhavani Mandala Deeksha Mahotsavam 2026",
+    "description": "Spiritual vow ceremony at Sri Durga Malleswara Swamy Varla Devasthanam",
+    "location": {
+      "name": "Sri Durga Malleswara Swamy Varla Devasthanam, Indrakeeladri",
+      "latitude": 16.525,
+      "longitude": 80.64
+    },
+    "start_time": "2026-11-20T00:00:00",
+    "end_time": "2026-11-24T23:59:59",
+    "expected_attendance": "Hundreds of devotees",
+    "affected_roads": [
+      "Indrakeeladri access roads"
+    ],
+    "source": "The Hindu",
+    "verification_status": "verified",
+    "provenance": "documented_news_report",
+    "event_status": "completed",
+    "timestamp": "2026-11-18T00:00:00"
+  },
+  {
+    "id": "september-2024-flood",
+    "event_type": "emergency",
+    "name": "September 2024 Flood Event",
+    "description": "Heavy rainfall and flooding caused highway closures and bridge damage",
+    "location": {
+      "name": "National Highway 65 (Vijayawada-Hyderabad)",
+      "latitude": 16.52,
+      "longitude": 80.62
+    },
+    "start_time": "2024-08-31T00:00:00",
+    "end_time": "2024-09-03T23:59:59",
+    "expected_attendance": "N/A (emergency event)",
+    "affected_roads": [
+      "NH-65 (Vijayawada-Hyderabad)",
+      "NH (Vijayawada-Khammam)",
+      "NH (Eluru-Vijayawada)"
+    ],
+    "source": "The Hindu, Times of India, Hindu BusinessLine, NDMA Situation Reports",
+    "verification_status": "verified",
+    "provenance": "documented_news_report",
+    "event_status": "completed",
+    "timestamp": "2026-11-18T00:00:00"
+  },
+  {
+    "id": "west-bypass-diversion-2026",
+    "event_type": "road_closure",
+    "name": "West Bypass Flyover Works Traffic Diversion",
+    "description": "Traffic diversion for shifting overhead electrical wires at Pamula Kaluva Junction",
+    "location": {
+      "name": "Pamula Kaluva Junction, Vijayawada",
+      "latitude": 16.53,
+      "longitude": 80.65
+    },
+    "start_time": "2026-11-20T10:00:00",
+    "end_time": "2026-11-20T17:00:00",
+    "expected_attendance": "N/A (road closure)",
+    "affected_roads": [
+      "West Bypass",
+      "Alternative routes via Chinna Avutapalli, Ramavarappadu, Varadhi"
+    ],
+    "source": "Deccan Chronicle",
+    "verification_status": "verified",
+    "provenance": "documented_news_report",
+    "event_status": "completed",
+    "timestamp": "2026-11-18T00:00:00"
+  }
+]

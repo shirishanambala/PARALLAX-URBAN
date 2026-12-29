@@ -1,0 +1,30 @@
+# PARALLAX-URBAN Backend Dependencies
+# Module 1: Project Foundation - Minimal dependencies only
+
+# Core web framework
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+
+# Data validation and settings
+pydantic>=2.9.0
+pydantic-settings>=2.6.0
+
+# Database ORM (future PostgreSQL + PostGIS integration)
+sqlalchemy>=2.0.35
+alembic>=1.13.0
+
+# Cross-platform path handling
+pathlib2>=2.3.7
+
+# HTTP client (for future API integrations)
+httpx>=0.27.0
+
+# Data processing (Module 2.2.2 - File-based data infrastructure)
+pandas>=2.2.3
+numpy>=2.3.0
+geopandas>=1.2.0
+shapely>=2.0.6
+pyogrio>=0.13.0
+pyproj>=3.7.0
+
+# Python version: 3.13.3

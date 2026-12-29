@@ -1,0 +1,42 @@
+{
+  "processing_date": "2026-12-13T11:06:10.123939",
+  "study_area": "Ajit Singh Nagar, Vijayawada, Andhra Pradesh",
+  "boundary_bbox": {
+    "min_lon": 80.6304977,
+    "min_lat": 16.5294512,
+    "max_lon": 80.6504977,
+    "max_lat": 16.5494512
+  },
+  "boundary_area_km2": 4.8,
+  "boundary_type": "OSM neighbourhood node bounding box (not official administrative boundary)",
+  "results": {
+    "krishna_flood_areas": {
+      "original_count": 884,
+      "transformed_count": 884,
+      "filtered_count": 3,
+      "outside_count": 881,
+      "intersection_percentage": 0.3393665158371041
+    },
+    "budameru_breaches_2024": {
+      "original_count": 21,
+      "transformed_count": 21,
+      "filtered_count": 1,
+      "outside_count": 20,
+      "intersection_percentage": 4.761904761904762
+    },
+    "floodforecast_points": {
+      "original_count": 198,
+      "transformed_count": 198,
+      "filtered_count": 0,
+      "outside_count": 198,
+      "intersection_percentage": 0.0
+    },
+    "reservoir_flood_zones": {
+      "original_count": 5000,
+      "transformed_count": 5000,
+      "filtered_count": 26,
+      "outside_count": 4974,
+      "intersection_percentage": 0.52
+    }
+  }
+}

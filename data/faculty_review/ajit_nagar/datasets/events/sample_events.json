@@ -1,0 +1,50 @@
+[
+  {
+    "id": "dasara-2026",
+    "event_type": "festival",
+    "name": "Dasara Sarannavaratri 2026",
+    "description": "Nine-night Navaratri festival at Sri Kanaka Durga Temple on Indrakeeladri Hill",
+    "location": {
+      "name": "Sri Durga Malleswara Swamy Varla Devasthanam, Indrakeeladri",
+      "latitude": 16.525,
+      "longitude": 80.64
+    },
+    "start_time": "2026-10-11T00:00:00",
+    "end_time": "2026-10-20T23:59:59",
+    "expected_attendance": "Large (devotees from Andhra Pradesh, Telangana, Tamil Nadu, Karnataka)",
+    "affected_roads": [
+      "Pamula Kaluva Junction",
+      "PCR Junction",
+      "Prakasam Statue",
+      "Gadda Bomma Centre"
+    ],
+    "source": "The Hindu, The Hans India",
+    "verification_status": "verified",
+    "provenance": "documented_news_report",
+    "event_status": "completed",
+    "timestamp": "2026-11-18T00:00:00"
+  },
+  {
+    "id": "vijayawada-utsav-2026",
+    "event_type": "public_event",
+    "name": "Vijayawada Utsav 2.0",
+    "description": "10-day cultural festival at MBP Stadium, Punnami Ghat, and other locations across the city",
+    "location": {
+      "name": "Makineni Basava Punnaiah (MBP) Stadium, Ajith Singh Nagar",
+      "latitude": 16.539,
+      "longitude": 80.645
+    },
+    "start_time": "2026-10-11T00:00:00",
+    "end_time": "2026-10-20T23:59:59",
+    "expected_attendance": "Large (city residents and devotees visiting Kanaka Durga temple)",
+    "affected_roads": [
+      "Roads near MBP Stadium",
+      "Punnami Ghat access roads"
+    ],
+    "source": "The Hans India",
+    "verification_status": "verified",
+    "provenance": "documented_news_report",
+    "event_status": "completed",
+    "timestamp": "2026-11-18T00:00:00"
+  }
+]

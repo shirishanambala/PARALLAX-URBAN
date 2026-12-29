@@ -1,0 +1,23 @@
+Dataset Name,Domain,Filename,Format,Source,Source URL,License,Date Range,Records,Features,CRS,Integration Status,Data Type,Limitations
+Historical Rainfall,Weather,ajit_singh_nagar_precipitation_daily.csv,CSV,Open-Meteo Historical Weather API,https://archive-api.open-meteo.com/v1/archive,CC BY 4.0,2022-01-01 to 2024-12-31,1096,N/A,N/A,INTEGRATED,Reanalysis (not ground measurements),Reanalysis data not ground measurements, single coordinate does not represent 4.8 km² area
+Sample Rainfall (10 days),Weather,sample_10_days.csv,CSV,Derived from ajit_singh_nagar_precipitation_daily.csv,N/A,N/A,2022-01-01 to 2022-01-10,10,N/A,N/A,INTEGRATED,Sample preview,Faculty review sample only
+OSM Road Network,GIS,ajit_singh_nagar_lines.geojson,GeoJSON,OpenStreetMap,https://download.openstreetmap.fr/,ODbL 1.0,Static (2024 snapshot),N/A,900,EPSG:4326,INTEGRATED,Static infrastructure,ROAD INFRASTRUCTURE NOT traffic observations, no vehicle counts/speed/congestion
+OSM Building Footprints,GIS,ajit_singh_nagar_multipolygons.geojson,GeoJSON,OpenStreetMap,https://download.openstreetmap.fr/,ODbL 1.0,Static (2024 snapshot),N/A,9731,EPSG:4326,INTEGRATED,Static infrastructure,Building geometry only
+OSM Points of Interest,GIS,ajit_singh_nagar_points.geojson,GeoJSON,OpenStreetMap,https://download.openstreetmap.fr/,ODbL 1.0,Static (2024 snapshot),N/A,116,EPSG:4326,INTEGRATED,Static infrastructure,ZERO parking amenities found, NOT parking location/occupancy data
+Event Records,Events,events.json,JSON,News reports (The Hindu Times of India etc.),Multiple,Varies,2024-2026,5,N/A,N/A,INTEGRATED,Qualitative records,QUALITATIVE only no quantitative attendance/traffic/parking measurements
+Sample Events,Events,sample_events.json,JSON,Derived from events.json,N/A,N/A,2024-2026,2,N/A,N/A,INTEGRATED,Sample preview,Faculty review sample only
+Krishna Flood Areas (Filtered),Flood,krishna_flood_areas_filtered.geojson,GeoJSON,APSDMA ArcGIS FeatureServer,https://apsdmagis.ap.gov.in/,Government,Static historical,3/884,N/A,EPSG:4326,INTEGRATED,Static historical flood layers,STATIC NOT real-time, regional not neighbourhood-specific, 0.34% intersection
+Budameru Breaches 2024 (Filtered),Flood,budameru_breaches_2024_filtered.geojson,GeoJSON,APSDMA ArcGIS FeatureServer,https://apsdmagis.ap.gov.in/,Government,Static historical,1/21,N/A,EPSG:4326,INTEGRATED,Static breach locations,STATIC NOT real-time, 4.76% intersection
+Reservoir Flood Zones (Filtered),Flood,reservoir_flood_zones_filtered.geojson,GeoJSON,APSDMA ArcGIS FeatureServer,https://apsdmagis.ap.gov.in/,Government,Static historical,26/5000,N/A,EPSG:4326,INTEGRATED,Static inundation zones,STATIC NOT real-time, API limit 5000/9000, 0.52% intersection
+Traffic Observations,Traffic,NONE,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT INTEGRATED,Missing,No public free API for Vijayawada, commercial APIs require paid subscription
+Vehicle Speed,Traffic,NONE,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT INTEGRATED,Missing,Not available
+Congestion Observations,Traffic,NONE,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT INTEGRATED,Missing,Not available
+Time-Stamped Traffic Records,Traffic,NONE,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT INTEGRATED,Missing,Not available
+Parking Facility Locations,Parking,NONE,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT INTEGRATED,Missing,OSM audit found ZERO parking amenities, commercial APIs require paid subscription
+Parking Capacity,Parking,NONE,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT INTEGRATED,Missing,Not available
+Parking Occupancy,Parking,NONE,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT INTEGRATED,Missing,Not available
+Entry and Exit Records,Parking,NONE,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT INTEGRATED,Missing,Not available
+Occupancy Time Series,Parking,NONE,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT INTEGRATED,Missing,Not available
+River Level Data,Flood,NONE,N/A,CWC NWDP Portal,https://nwdp.nwic.gov.in/,Government,1961-2025,N/A,N/A,N/A,NOT INTEGRATED,Missing,Available via manual CSV download not downloaded
+Flood Extent Maps,Flood,NONE,N/A,NRSC/ISRO,https://ndem.nrsc.gov.in/,Government,2024-09,N/A,N/A,N/A,NOT INTEGRATED,Missing,PDF only not georeferenced
+Flood Labels,Flood,NONE,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,N/A,NOT INTEGRATED,Missing,No supervised flood labels exist

@@ -1,0 +1,225 @@
+{
+  "faculty_review_package": {
+    "created_date": "2026-12-13",
+    "study_area": "Ajit Singh Nagar, Vijayawada, Andhra Pradesh, India",
+    "purpose": "Faculty review demonstration of PARALLAX-URBAN project datasets",
+    "version": "1.0"
+  },
+  "datasets": {
+    "weather": {
+      "files": [
+        {
+          "name": "ajit_singh_nagar_precipitation_daily.csv",
+          "format": "CSV",
+          "records": 1096,
+          "date_range": "2022-01-01 to 2024-12-31",
+          "source": "Open-Meteo Historical Weather API (ERA5/ERA5-Land reanalysis)",
+          "source_url": "https://archive-api.open-meteo.com/v1/archive",
+          "license": "CC BY 4.0",
+          "attribution": "Data from Open-Meteo. For attribution, please cite: Open-Meteo Historical Weather API (https://open-meteo.com/)",
+          "coordinate": "16.5394512°N, 80.6404977°E",
+          "api_snapped_coordinate": "16.555359°N, 80.64824°E",
+          "data_type": "Reanalysis (not ground measurements)",
+          "limitations": [
+            "Reanalysis data, not direct ground measurements",
+            "Single coordinate does not represent rainfall variation across 4.8 km² study area",
+            "API snapped coordinates (~1.6 km from requested Ajit Singh Nagar center)"
+          ]
+        },
+        {
+          "name": "sample_10_days.csv",
+          "format": "CSV",
+          "records": 10,
+          "purpose": "Sample preview for faculty review",
+          "source": "Derived from ajit_singh_nagar_precipitation_daily.csv"
+        }
+      ]
+    },
+    "gis": {
+      "files": [
+        {
+          "name": "ajit_singh_nagar_lines.geojson",
+          "format": "GeoJSON",
+          "features": 900,
+          "feature_breakdown": {
+            "road_segments": 856,
+            "railway_segments": 44
+          },
+          "total_length_km": 241.69,
+          "source": "OpenStreetMap via download.openstreetmap.fr",
+          "source_url": "https://download.openstreetmap.fr/extracts/asia/india/andhra_pradesh-latest.osm.pbf",
+          "license": "ODbL 1.0",
+          "attribution": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "crs": "EPSG:4326 (WGS84)",
+          "data_type": "Static infrastructure (geometry and road classifications)",
+          "important_note": "This is ROAD INFRASTRUCTURE, NOT traffic observations. It contains geometry and road classifications, but NO vehicle counts, speed, or congestion data."
+        },
+        {
+          "name": "ajit_singh_nagar_multipolygons.geojson",
+          "format": "GeoJSON",
+          "features": 9731,
+          "feature_breakdown": {
+            "generic_buildings": 9362,
+            "houses": 223,
+            "apartments": 88,
+            "residential": 3,
+            "retail": 2,
+            "schools": 2,
+            "others": 51
+          },
+          "building_density_per_km2": 2027,
+          "source": "OpenStreetMap via download.openstreetmap.fr",
+          "source_url": "https://download.openstreetmap.fr/extracts/asia/india/andhra_pradesh-latest.osm.pbf",
+          "license": "ODbL 1.0",
+          "attribution": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "crs": "EPSG:4326 (WGS84)",
+          "data_type": "Static infrastructure (building geometry)"
+        },
+        {
+          "name": "ajit_singh_nagar_points.geojson",
+          "format": "GeoJSON",
+          "features": 116,
+          "point_types": ["Temples", "Mosques", "Hospitals", "Clinics", "ATMs", "Restaurants", "Bakeries", "Hotels", "Water tower", "Parks", "Schools"],
+          "parking_amenities_found": 0,
+          "source": "OpenStreetMap via download.openstreetmap.fr",
+          "source_url": "https://download.openstreetmap.fr/extracts/asia/india/andhra_pradesh-latest.osm.pbf",
+          "license": "ODbL 1.0",
+          "attribution": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+          "crs": "EPSG:4326 (WGS84)",
+          "data_type": "Static infrastructure (POI locations)",
+          "important_note": "OSM points contain points of interest, but ZERO parking amenities. This is infrastructure data, NOT parking location or occupancy data."
+        }
+      ]
+    },
+    "events": {
+      "files": [
+        {
+          "name": "events.json",
+          "format": "JSON",
+          "records": 5,
+          "date_range": "2024-2026",
+          "geographic_coverage": "Vijayawada city (including Ajit Singh Nagar area)",
+          "source": "News reports (The Hindu, Times of India, Deccan Chronicle, NDMA Situation Reports)",
+          "data_type": "Qualitative event records",
+          "important_note": "Event records are QUALITATIVE only. They contain event locations, qualitative attendance estimates, and affected road names. They do NOT contain quantitative traffic counts or parking occupancy measurements."
+        },
+        {
+          "name": "sample_events.json",
+          "format": "JSON",
+          "records": 2,
+          "purpose": "Sample preview for faculty review",
+          "source": "Derived from events.json"
+        }
+      ]
+    },
+    "flood": {
+      "files": [
+        {
+          "name": "krishna_flood_areas_filtered.geojson",
+          "format": "GeoJSON",
+          "original_features": 884,
+          "filtered_features": 3,
+          "intersection_percentage": 0.34,
+          "source": "APSDMA ArcGIS FeatureServer",
+          "source_url": "https://apsdmagis.ap.gov.in/gisserver/rest/services/Hosted/NP_Hazard/FeatureServer/18",
+          "license": "Government data (specific license not documented)",
+          "attribution": "Andhra Pradesh State Disaster Management Authority (APSDMA)",
+          "crs": "EPSG:4326 (WGS84)",
+          "data_type": "Static flood extent mapping (historical)",
+          "important_note": "These are STATIC HISTORICAL flood layers, NOT real-time flood monitoring. Regional coverage (Krishna River basin), not neighbourhood-specific. Small intersection percentage indicates limited neighbourhood-level detail."
+        },
+        {
+          "name": "budameru_breaches_2024_filtered.geojson",
+          "format": "GeoJSON",
+          "original_features": 21,
+          "filtered_features": 1,
+          "intersection_percentage": 4.76,
+          "source": "APSDMA ArcGIS FeatureServer",
+          "source_url": "https://apsdmagis.ap.gov.in/gisserver/rest/services/Hosted/NP_Hazard/FeatureServer/0",
+          "license": "Government data (specific license not documented)",
+          "attribution": "Andhra Pradesh State Disaster Management Authority (APSDMA)",
+          "crs": "EPSG:4326 (WGS84)",
+          "data_type": "Static breach locations (historical)"
+        },
+        {
+          "name": "reservoir_flood_zones_filtered.geojson",
+          "format": "GeoJSON",
+          "original_features": 5000,
+          "filtered_features": 26,
+          "intersection_percentage": 0.52,
+          "api_limit_note": "Only 5,000 of 9,000 features downloaded due to API limit",
+          "source": "APSDMA ArcGIS FeatureServer",
+          "source_url": "https://apsdmagis.ap.gov.in/gisserver/rest/services/Hosted/NP_Hazard/FeatureServer/22",
+          "license": "Government data (specific license not documented)",
+          "attribution": "Andhra Pradesh State Disaster Management Authority (APSDMA)",
+          "crs": "EPSG:4326 (WGS84)",
+          "data_type": "Static inundation zones (historical)"
+        }
+      ]
+    }
+  },
+  "missing_data": {
+    "traffic": {
+      "status": "MISSING",
+      "missing_datasets": [
+        "Vehicle counts",
+        "Vehicle speed",
+        "Congestion observations",
+        "Time-stamped traffic records"
+      ],
+      "reason": "No public free API provides traffic data for Vijayawada",
+      "available_via": "Commercial APIs (paid subscription) or manual data collection"
+    },
+    "parking": {
+      "status": "MISSING",
+      "missing_datasets": [
+        "Parking facility locations",
+        "Capacity",
+        "Occupied and available spaces",
+        "Entry and exit records",
+        "Occupancy time series"
+      ],
+      "reason": "No public free API provides parking data for Vijayawada, OSM audit found ZERO parking amenities",
+      "available_via": "Commercial APIs (paid subscription) or manual data collection"
+    },
+    "flood": {
+      "status": "PARTIALLY AVAILABLE",
+      "available": "APSDMA static historical layers (downloaded and validated)",
+      "missing": [
+        "River level data (available but not downloaded)",
+        "Flood extent maps (PDF only, not georeferenced)",
+        "Flood labels (not available)"
+      ],
+      "reason": "CWC data requires manual download, NRSC maps require georeferencing, no flood labels exist"
+    }
+  },
+  "api_integrations": {
+    "weather": {
+      "status": "INTEGRATED",
+      "provider": "Open-Meteo",
+      "endpoints": [
+        "Current Weather API",
+        "Forecast API",
+        "Historical Weather API"
+      ],
+      "license": "Free for non-commercial use"
+    },
+    "traffic": {
+      "status": "NOT INTEGRATED",
+      "reason": "No public free API for Vijayawada traffic data",
+      "commercial_apis": ["Google Maps Platform", "Mappls", "TomTom", "HERE"],
+      "government_sources": ["NTR Police (manual dashboard only)", "ASTraM app (mobile only)"]
+    },
+    "parking": {
+      "status": "NOT INTEGRATED",
+      "reason": "No public free API for Vijayawada parking data, OSM audit found ZERO parking amenities",
+      "commercial_apis": ["ParkingRhino", "Parking Intelligence"],
+      "government_sources": ["VMC Smart Parking (Parkinslot app, status unknown)", "ASTraM app (mobile only)"]
+    },
+    "flood": {
+      "status": "PARTIALLY INTEGRATED",
+      "integrated": ["APSDMA ArcGIS FeatureServer (static historical layers)"],
+      "not_integrated": ["CWC river level data (manual download only)", "NRSC flood maps (PDF only, not georeferenced)"]
+    }
+  }
+}

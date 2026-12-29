@@ -1,0 +1,83 @@
+{
+  "dataset_name": "APSDMA Krishna Flood Areas",
+  "description": "Krishna River flood areas from Andhra Pradesh State Disaster Management Authority (APSDMA)",
+  "source_provider": "APSDMA (Andhra Pradesh State Disaster Management Authority)",
+  "source_url": "https://apsdmagis.ap.gov.in/gisserver/rest/services/Hosted/NP_Hazard/FeatureServer/18",
+  "layer_id": 18,
+  "layer_name": "krishna_flood_areas",
+  "download_date": "2026-12-13T10:52:00Z",
+  "file_format": "GeoJSON",
+  "original_filename": "krishna_flood_areas.geojson",
+  "local_path": "data/raw/flood/apsdma/krishna_flood_areas.geojson",
+  "file_size_mb": 2.8,
+  "geometry_type": "Polygon",
+  "feature_count": 884,
+  "spatial_reference": {
+    "wkid": 102100,
+    "latestWkid": 3857,
+    "name": "WGS 1984 Web Mercator (Auxiliary Sphere)"
+  },
+  "geographic_coverage": {
+    "description": "Krishna River flood areas in Andhra Pradesh",
+    "districts_included": ["NTR", "Guntur", "Palnadu"],
+    "extent_min_x": 8828383.534710988,
+    "extent_min_y": 1771131.9282564148,
+    "extent_max_x": 9032887.066653073,
+    "extent_max_y": 1901517.1539821103,
+    "units": "esriMeters"
+  },
+  "temporal_coverage": {
+    "timestamp_field": "created_at",
+    "sample_timestamp": 1771528624000,
+    "sample_date": "2026-02-01T00:00:00Z",
+    "data_type": "Static (flood extent mapping)",
+    "update_frequency": "Unknown (not documented)"
+  },
+  "attributes": [
+    "objectid",
+    "objectid_12",
+    "objectid_1",
+    "dname",
+    "dmname",
+    "dvname",
+    "dhabcode",
+    "nhabcode",
+    "dcode",
+    "mcode",
+    "vcode",
+    "dmv_code",
+    "temp",
+    "shape_leng",
+    "shape_le_1",
+    "source_table",
+    "created_at",
+    "district_name",
+    "district_28_legacy",
+    "district_code_28_legacy",
+    "district_lgd"
+  ],
+  "data_type": "Static GIS dataset (flood extent polygons)",
+  "access_method": "Public ArcGIS FeatureServer API",
+  "api_status": "Publicly accessible",
+  "license": "Government data (specific license not documented)",
+  "attribution_required": true,
+  "attribution_text": "Andhra Pradesh State Disaster Management Authority (APSDMA)",
+  "processing_steps": [
+    "Queried APSDMA FeatureServer for layer 18 (krishna_flood_areas)",
+    "Downloaded all 884 features as GeoJSON",
+    "Saved to data/raw/flood/apsdma/krishna_flood_areas.geojson"
+  ],
+  "known_limitations": [
+    "Data is static flood extent mapping, not real-time monitoring",
+    "No flood depth or severity information in attributes",
+    "No temporal information indicating when each flood event occurred",
+    "Created_at timestamp is same for all features (2026-02-01), suggesting bulk upload",
+    "CRS is Web Mercator (EPSG:3857), requires transformation to WGS84 for compatibility with other datasets",
+    "Geographic coverage is Krishna River basin level, not neighbourhood-specific",
+    "No validation of flood extent accuracy",
+    "No ground truth verification documented"
+  ],
+  "verification_status": "Downloaded and verified",
+  "integration_status": "Not integrated (requires CRS transformation and spatial validation)",
+  "relevance_to_ajit_singh_nagar": "City/regional level (requires spatial intersection to determine neighbourhood coverage)"
+}

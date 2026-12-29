@@ -1,0 +1,114 @@
+{
+  "download_session": {
+    "date": "2026-12-13T10:52:00Z",
+    "purpose": "Module 2.2.6 APSDMA Flood GIS Data Acquisition",
+    "study_area": "Ajit Singh Nagar, Vijayawada, Andhra Pradesh, India"
+  },
+  "source_service": {
+    "name": "APSDMA ArcGIS FeatureServer",
+    "url": "https://apsdmagis.ap.gov.in/gisserver/rest/services/Hosted/NP_Hazard/FeatureServer",
+    "service_id": "ac3c805402ca4dddb55aeef7539a5cad",
+    "service_name": "Hosted/NP_Hazard",
+    "type": "FeatureServer",
+    "spatial_reference": {
+      "wkid": 102100,
+      "latestWkid": 3857,
+      "name": "WGS 1984 Web Mercator (Auxiliary Sphere)"
+    },
+    "access": "Public (no authentication required)",
+    "max_record_count": 5000
+  },
+  "layers_downloaded": [
+    {
+      "layer_id": 0,
+      "layer_name": "budameru_breaches_2024",
+      "geometry_type": "Point",
+      "feature_count": 21,
+      "file": "budameru_breaches_2024.geojson",
+      "file_size_kb": 8.3,
+      "download_time": "2026-12-13T10:53:00Z",
+      "description": "Budameru canal breach locations from 2024 floods",
+      "relevance": "City/regional level (Budameru canal is relevant to Vijayawada)"
+    },
+    {
+      "layer_id": 2,
+      "layer_name": "floodforecast_points",
+      "geometry_type": "Point",
+      "feature_count": 198,
+      "file": "floodforecast_points.geojson",
+      "file_size_kb": 131,
+      "download_time": "2026-12-13T10:53:00Z",
+      "description": "Flood forecast monitoring points",
+      "relevance": "Regional flood monitoring network"
+    },
+    {
+      "layer_id": 18,
+      "layer_name": "krishna_flood_areas",
+      "geometry_type": "Polygon",
+      "feature_count": 884,
+      "file": "krishna_flood_areas.geojson",
+      "file_size_mb": 2.8,
+      "download_time": "2026-12-13T10:52:00Z",
+      "description": "Krishna River flood extent polygons",
+      "relevance": "City/regional level (Krishna River flood areas for Vijayawada region)"
+    },
+    {
+      "layer_id": 22,
+      "layer_name": "reservoir_flood_zones",
+      "geometry_type": "Polygon",
+      "feature_count": 9000,
+      "file": "reservoir_flood_zones.geojson",
+      "file_size_mb": 15,
+      "download_time": "2026-12-13T10:54:00Z",
+      "description": "Reservoir flood inundation zones",
+      "relevance": "Regional (reservoir flood impact assessment)"
+    }
+  ],
+  "layers_not_downloaded": [
+    {
+      "layer_id": 19,
+      "layer_name": "krishna_flood_village_lc",
+      "reason": "Large dataset (39,435 features), may exceed download time and storage",
+      "recommendation": "Download if village-level detail is required"
+    },
+    {
+      "layer_id": 5,
+      "layer_name": "budameru_breach_lines_2024",
+      "reason": "Line features of budameru breaches (downloaded point version instead)",
+      "recommendation": "Download if line geometry is required for analysis"
+    },
+    {
+      "layer_id": 7,
+      "layer_name": "floodforecast_river_links",
+      "reason": "River network for flood forecasting (downloaded point version instead)",
+      "recommendation": "Download if river network geometry is required"
+    },
+    {
+      "layer_id": 13,
+      "layer_name": "floodforecast_catchments",
+      "reason": "Catchment polygons for flood forecasting (not prioritized for initial download)",
+      "recommendation": "Download if catchment-level analysis is required"
+    }
+  ],
+  "processing_status": {
+    "raw_downloads": "Complete (4 layers downloaded)",
+    "crs_transformation": "Not performed (requires EPSG:3857 to EPSG:4326 transformation)",
+    "spatial_validation": "Not performed (requires CRS transformation first)",
+    "processed_outputs": "Not created (requires CRS transformation and spatial validation)"
+  },
+  "next_steps": [
+    "Transform CRS from EPSG:3857 to EPSG:4326 (WGS84)",
+    "Perform spatial intersection with Ajit Singh Nagar boundary",
+    "Calculate features inside and outside study area",
+    "Create processed outputs in data/processed/flood/apsdma/",
+    "Integrate with flood service if data is relevant to study area"
+  ],
+  "known_limitations": [
+    "All data is in EPSG:3857 (Web Mercator), requires transformation to WGS84",
+    "Data is static mapping, not real-time monitoring",
+    "No temporal flood depth or severity information",
+    "No ground truth verification documented",
+    "Geographic coverage is regional (Krishna River basin), not neighbourhood-specific",
+    "City/regional level data may not be granular enough for Ajit Singh Nagar neighbourhood analysis"
+  ]
+}

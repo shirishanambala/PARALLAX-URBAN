@@ -1,0 +1,179 @@
+# PARALLAX-URBAN Git Ignore
+# Module 1: Foundation - Protects sensitive and generated files
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# Virtual Environment
+backend/.venv/
+venv/
+ENV/
+env/
+.venv/
+
+# Environment and Secrets
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+secrets/
+credentials/
+
+# Node.js / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+.vite/
+.svelte-kit/
+
+# Dataset and Model Artifacts
+data/raw/*
+!data/raw/README.md
+data/processed/*
+!data/processed/README.md
+data/synthetic/*
+!data/synthetic/README.md
+ai/models/*
+!ai/models/README.md
+models/*
+!models/README.md
+*.pth
+*.pt
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.joblib
+*.onnx
+*.pb
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints/
+*.ipynb
+
+# Reports and Outputs
+reports/*
+!reports/README.md
+*.pdf
+*.docx
+*.xlsx
+outputs/
+temp/
+tmp/
+
+# IDE and OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.log
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Geospatial file formats (explicit patterns for clarity)
+*.geojson
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.qpj
+*.gpkg
+*.pbf
+*.osm
+*.graphml
+*.gml
+
+# Columnar data formats
+*.parquet
+*.feather
+
+# Temporary processing files
+*_temp.*
+*_tmp.*
+*.tmp
+
+# Build Artifacts
+*.egg
+*.whl
+
+# PARALLAX-URBAN runtime state (credentials and sessions are created at first run; never commit them)
+data/sqlite/*.db
+data/sqlite/*.db-wal
+data/sqlite/*.db-shm
+frontend/dist/
+
+# Keep frontend GIS assets for public deployment
+!frontend/public/data/
+!frontend/public/data/processed/
+!frontend/public/data/processed/osm/
+!frontend/public/data/processed/osm/*.geojson
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+frontend/dist/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+data/sqlite/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
