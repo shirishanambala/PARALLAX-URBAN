@@ -1,0 +1,25 @@
+﻿services:
+  - type: web
+    name: parallax-urban-backend
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r backend/requirements.txt
+    startCommand: cd backend && uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.3
+      - key: PARALLAX_AUTH_ENFORCED
+        value: "true"
+      - key: PARALLAX_COOKIE_SECURE
+        value: "true"
+      - key: PARALLAX_ENABLE_DOCS
+        value: "false"
+      - key: PARALLAX_DB_PATH
+        value: /var/data/parallax.db
+
+    disk:
+      name: parallax-database
+      mountPath: /var/data
+      sizeGB: 1
